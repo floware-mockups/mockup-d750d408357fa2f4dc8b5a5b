@@ -1,0 +1,240 @@
+{
+  "title": "Gestione delle richieste di manutenzione",
+  "description": "Registro tecnico delle segnalazioni sui locali e monitoraggio delle richieste aperte per ufficio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste-manutenzione",
+      "title": "Richieste di manutenzione",
+      "description": "Elenco delle richieste con stato, ufficio responsabile della segnalazione e scadenza prevista.",
+      "metrics": [
+        {
+          "label": "Richieste totali",
+          "value": "8"
+        },
+        {
+          "label": "Aperte",
+          "value": "4"
+        },
+        {
+          "label": "In corso",
+          "value": "3"
+        },
+        {
+          "label": "Chiuse",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Locale",
+        "Ufficio richiedente",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "RM-26041",
+          "Sala Lume",
+          "Ufficio Vela",
+          "Aperta",
+          "18/06/2026"
+        ],
+        [
+          "RM-26042",
+          "Archivio Nubi",
+          "Ufficio Loto",
+          "In corso",
+          "19/06/2026"
+        ],
+        [
+          "RM-26043",
+          "Aula Brina",
+          "Ufficio Riva",
+          "Aperta",
+          "20/06/2026"
+        ],
+        [
+          "RM-26044",
+          "Atrio Sorgente",
+          "Ufficio Vela",
+          "Chiusa",
+          "16/06/2026"
+        ],
+        [
+          "RM-26045",
+          "Sala Quarzo",
+          "Ufficio Loto",
+          "In corso",
+          "21/06/2026"
+        ],
+        [
+          "RM-26046",
+          "Locale Cedro",
+          "Ufficio Riva",
+          "Aperta",
+          "22/06/2026"
+        ],
+        [
+          "RM-26047",
+          "Corridoio Aurora",
+          "Ufficio Vela",
+          "In corso",
+          "23/06/2026"
+        ],
+        [
+          "RM-26048",
+          "Sala Nuvola",
+          "Ufficio Loto",
+          "Aperta",
+          "24/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Locale",
+        "Ufficio richiedente",
+        "Stato",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "scheda-richiesta",
+      "title": "Scheda della richiesta",
+      "description": "Dettaglio di una richiesta selezionata, con cronologia degli aggiornamenti e informazioni operative.",
+      "metrics": [
+        {
+          "label": "Richiesta selezionata",
+          "value": "RM-26042"
+        },
+        {
+          "label": "Stato",
+          "value": "In corso"
+        },
+        {
+          "label": "Giorni alla scadenza",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Data",
+        "Evento",
+        "Responsabile ufficio"
+      ],
+      "rows": [
+        [
+          "RM-26042",
+          "15/06/2026",
+          "Segnalata una perdita presso l'archivio",
+          "Ufficio Loto"
+        ],
+        [
+          "RM-26042",
+          "16/06/2026",
+          "Verifica iniziale completata",
+          "Ufficio Loto"
+        ],
+        [
+          "RM-26042",
+          "17/06/2026",
+          "Intervento programmato",
+          "Ufficio Tecnico Faggio"
+        ],
+        [
+          "RM-26042",
+          "17/06/2026",
+          "Materiali predisposti",
+          "Ufficio Tecnico Faggio"
+        ],
+        [
+          "RM-26042",
+          "18/06/2026",
+          "Lavoro in corso",
+          "Ufficio Tecnico Faggio"
+        ],
+        [
+          "RM-26042",
+          "18/06/2026",
+          "Controllo finale da pianificare",
+          "Ufficio Loto"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Data",
+        "Evento",
+        "Responsabile ufficio"
+      ]
+    },
+    {
+      "id": "carico-per-ufficio",
+      "title": "Richieste aperte per ufficio",
+      "description": "Riepilogo del carico delle richieste ancora aperte, suddiviso per ufficio richiedente.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "4"
+        },
+        {
+          "label": "Uffici coinvolti",
+          "value": "3"
+        },
+        {
+          "label": "Scadenze entro 3 giorni",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Ufficio richiedente",
+        "Richieste aperte",
+        "Locale",
+        "Prossima scadenza"
+      ],
+      "rows": [
+        [
+          "Ufficio Vela",
+          "1",
+          "Sala Lume",
+          "18/06/2026"
+        ],
+        [
+          "Ufficio Vela",
+          "1",
+          "Corridoio Aurora",
+          "23/06/2026"
+        ],
+        [
+          "Ufficio Loto",
+          "1",
+          "Sala Nuvola",
+          "24/06/2026"
+        ],
+        [
+          "Ufficio Riva",
+          "1",
+          "Locale Cedro",
+          "22/06/2026"
+        ],
+        [
+          "Ufficio Loto",
+          "1",
+          "Sala Quarzo",
+          "21/06/2026"
+        ],
+        [
+          "Ufficio Riva",
+          "1",
+          "Aula Brina",
+          "20/06/2026"
+        ]
+      ],
+      "form": [
+        "Ufficio richiedente",
+        "Richieste aperte",
+        "Locale",
+        "Prossima scadenza"
+      ]
+    }
+  ]
+}
